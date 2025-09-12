@@ -27,5 +27,19 @@ int main() {
     cout << fixed << setprecision(2);
     cout << "Seu IMC é: " << imc << endl;
 
+    // Classifica IMC
+    if (imc < 18.5)
+        cout << "Classificação: Abaixo do peso" << endl;
+    else if (imc < 24.9)
+        cout << "Classificação: Peso normal" << endl;
+    else if (imc < 29.9)
+        cout << "Classificação: Sobrepeso" << endl;
+    else if (imc < 34.9)
+        cout << "Classificação: Obesidade grau I" << endl;
+    else if (imc < 39.9)
+        cout << "Classificação: Obesidade grau II" << endl;
+    else
+        cout << "Classificação: Obesidade grau III (obesidade mórbida)" << endl;
+
     return 0;
 }
